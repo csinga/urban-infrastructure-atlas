@@ -1,0 +1,46 @@
+{
+  "edges": [
+    [
+      "A",
+      "B",
+      3,
+      "road"
+    ],
+    [
+      "B",
+      "C",
+      2,
+      "bridge"
+    ],
+    [
+      "C",
+      "D",
+      3,
+      "road"
+    ],
+    [
+      "A",
+      "D",
+      15,
+      "bypass"
+    ],
+    [
+      "C",
+      "E",
+      1,
+      "footbridge"
+    ]
+  ],
+  "areas": {
+    "A": "residential",
+    "B": "market",
+    "E": "residential"
+  },
+  "services": [
+    "D"
+  ],
+  "closed": [
+    "bridge",
+    "footbridge"
+  ]
+}

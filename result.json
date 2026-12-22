@@ -1,0 +1,23 @@
+{
+  "A": {
+    "land_use": "residential",
+    "status": "connected",
+    "baseline_min": 8,
+    "scenario_min": 15,
+    "detour_min": 7
+  },
+  "B": {
+    "land_use": "market",
+    "status": "connected",
+    "baseline_min": 5,
+    "scenario_min": 18,
+    "detour_min": 13
+  },
+  "E": {
+    "land_use": "residential",
+    "status": "isolated",
+    "baseline_min": 4,
+    "scenario_min": null,
+    "detour_min": null
+  }
+}
